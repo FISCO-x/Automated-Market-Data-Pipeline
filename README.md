@@ -1,2 +1,12 @@
-# Automated-Market-Data-Pipeline
-ngineered a PowerShell script leveraging REST APIs to automate the extraction and formatting of live market data. The pipeline processes JSON payloads into persistent CSV logs, enabling dynamic visualization and trend analysis of moving averages and volatility within Power BI dashboards.
+How to Run and Test It
+To run and test this locally on your Intel MacBook Air, you will just need to use PowerShell Core.
+
+Open your Mac Terminal.
+
+Install PowerShell via Homebrew by typing: brew install --cask powershell
+
+Launch PowerShell by typing: pwsh
+
+Navigate to the folder where you saved the file and execute it by typing: .\MarketPipeline.ps1
+
+Open the newly created MarketDataLog.csv file in Excel to verify the data was captured.
